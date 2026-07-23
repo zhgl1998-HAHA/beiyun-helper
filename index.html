@@ -1,1 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>备孕暖心小助手 - 微博AI互动</title>
+    <style>
+        /* ===== 全局重置 & 字体 ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(145deg, #fdf6f0 0%, #f8ede8 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* ===== 主卡片 ===== */
+        .card {
+            max-width: 480px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 48px 36px;
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(180, 120, 100, 0.15);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+        }
+
+        /* ===== 图标 ===== */
+        .icon {
+            font-size: 64px;
+            margin-bottom: 12px;
+            display: block;
+            line-height: 1;
+        }
+
+        /* ===== 标题 ===== */
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            color: #5a3e36;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        /* ===== 副标题 ===== */
+        .sub {
+            font-size: 16px;
+            color: #a07c70;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        /* ===== 标签 ===== */
+        .badge {
+            display: inline-block;
+            background: #f0e0d8;
+            color: #6a4e44;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+
+        /* ===== 功能列表 ===== */
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            text-align: left;
+            margin-bottom: 28px;
+        }
+
+        .feature-item {
+            background: #f8f0ec;
+            padding: 12px 18px;
+            border-radius: 16px;
+            font-size: 15px;
+            color: #3d2c26;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .feature-item span {
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        /* ===== 按钮 ===== */
+        .btn {
+            display: inline-block;
+            background: #eb6b4a;
+            color: #fff;
+            padding: 14px 40px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.2s;
+            border: none;
+            cursor: default;
+            width: 100%;
+            max-width: 280px;
+        }
+
+        .btn:hover {
+            background: #d95a3a;
+            transform: scale(1.02);
+        }
+
+        /* ===== 页脚 ===== */
+        .footer {
+            margin-top: 24px;
+            font-size: 13px;
+            color: #b09588;
+            border-top: 1px solid #ede0da;
+            padding-top: 20px;
+        }
+
+        .footer a {
+            color: #b09588;
+            text-decoration: none;
+            border-bottom: 1px dotted #dccac2;
+        }
+
+        .footer a:hover {
+            color: #8a6e62;
+            border-bottom-color: #8a6e62;
+        }
+
+        /* ===== 响应式 ===== */
+        @media (max-width: 480px) {
+            .card {
+                padding: 32px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .feature-item {
+                font-size: 14px;
+                padding: 10px 14px;
+            }
+
+            .btn {
+                font-size: 15px;
+                padding: 12px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <!-- 主图标 -->
+        <span class="icon">🌷</span>
+
+        <!-- 标题 -->
+        <h1>备孕暖心小助手</h1>
+
+        <!-- 标签 -->
+        <div class="badge">🤖 微博AI互动应用</div>
+
+        <!-- 副标题 -->
+        <p class="sub">
+            用温暖陪伴每一位备孕路上的姐妹。<br>
+            通过微博连接，让AI为你送上共情与鼓励。
+        </p>
+
+        <!-- 功能列表 -->
+        <div class="feature-grid">
+            <div class="feature-item">
+                <span>💬</span> 智能评论：分析博文，生成有温度的回复
+            </div>
+            <div class="feature-item">
+                <span>🔍</span> 关键词追踪：捕捉备孕、试管相关话题
+            </div>
+            <div class="feature-item">
+                <span>🌸</span> 情感陪伴：不做建议，只给理解和拥抱
+            </div>
+        </div>
+
+        <!-- 模拟登录按钮 -->
+        <div class="btn">使用微博账号登录</div>
+
+        <!-- 页脚 -->
+        <div class="footer">
+            由 <a href="#">备孕暖心小助手</a> 提供 · 数据本地处理
+        </div>
+
+    </div>
+
+</body>
+</html>
