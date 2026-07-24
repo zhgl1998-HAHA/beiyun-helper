@@ -1,1 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>备孕暖心小助手</title>
+    <style>
+        /* 基础样式重置 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 640px;
+            width: 100%;
+            background: white;
+            border-radius: 24px;
+            padding: 48px 32px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            background: #e8f5e9;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 16px;
+        }
+        h1 { font-size: 28px; font-weight: 700; color: #1a1a2e; margin-bottom: 8px; }
+        .subtitle { font-size: 18px; color: #4a4a6a; margin-bottom: 32px; }
+        .card {
+            background: #f8f9fa;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        .card h3 { font-size: 16px; color: #333; margin-bottom: 12px; }
+        .card ul { list-style: none; padding: 0; }
+        .card ul li {
+            padding: 8px 0;
+            color: #555;
+            border-bottom: 1px solid #eee;
+            font-size: 15px;
+        }
+        .card ul li:last-child { border-bottom: none; }
+        .btn {
+            display: inline-block;
+            background: #ff8200;
+            color: white;
+            padding: 14px 48px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover { background: #e67300; }
+        .footer-note {
+            margin-top: 24px;
+            font-size: 14px;
+            color: #999;
+        }
+        .footer-note a { color: #ff8200; text-decoration: none; }
+    </style>
+</head>
+<body>
 
+<div class="container">
+    <div class="app-icon">🤱</div>
+    <h1>备孕暖心小助手</h1>
+    <p class="subtitle">用温暖陪伴每一位备孕路上的姐妹</p>
+
+    <div class="card">
+        <h3>✨ 功能介绍</h3>
+        <ul>
+            <li>🤖 智能评论：分析博文情绪，生成有温度的回复</li>
+            <li>🔍 关键词追踪：捕捉备孕、试管相关话题</li>
+            <li>💝 情感陪伴：不做建议，只给理解和拥抱</li>
+        </ul>
+    </div>
+
+    <a href="/login" class="btn">使用微博账号登录</a>
+    <p class="footer-note">
+        由 <a href="#" target="_blank">备孕暖心小助手</a> 提供 · 数据本地处理
+    </p>
+</div>
+
+</body>
+</html>
